@@ -1,11 +1,11 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0891b2&height=190§ion=header&text=Sameer%20Singh&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%E2%80%A2%20Flutter%20%E2%80%A2%20Full-Stack%20Web%20%E2%80%A2%20Game%20Dev&descSize=18&descAlignY=62&animation=fadeIn" alt="Sameer Singh Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0f172a,50:1e3a8a,100:0891b2&height=180§ion=header&text=Sameer%20Singh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%E2%80%A2%20Flutter%20%E2%80%A2%20Full-Stack%20Web%20%E2%80%A2%20Game%20Dev&descSize=18&descAlignY=66&animation=fadeIn" alt="Sameer Singh Banner" width="100%" />
 </p>
 
-<!-- Animated Subtitle -->
+<!-- Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=0EA5E9¢er=true&vCenter=true&width=680&lines=B.Tech+AI+Student+%40+Bennett+University+(2026%E2%80%932030);AI%2FML+%26+Python+Developer;Flutter+%26+Full-Stack+Web+Builder;Game+Developer+(Unity+6+%26+Unreal+Engine);Open+to+Internships+%26+Collaborations" alt="Typing Subtitle" />
+  <b>B.Tech AI Student @ Bennett University (2026–2030) • Open to Internships & Collaborations</b>
 </p>
 
 <!-- Quick Badges -->
@@ -15,9 +15,6 @@
   </a>
   <a href="mailto:A26ARIU0095@bennett.edu.in">
     <img src="https://img.shields.io/badge/Email-A26ARIU0095%40bennett.edu.in-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://mess-food-waste.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Live%20Demo-Mess%20Analytics-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" />
   </a>
   <a href="https://instagram.com/code.with.sameerr" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%40code.with.sameerr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
@@ -74,24 +71,24 @@
       <sub><b>Stack:</b> Flutter · Firebase (Auth & Firestore) · GitHub Assets</sub>
     </td>
     <td width="50%" valign="top">
-      <h4>📊 <a href="https://mess-food-waste.netlify.app">Campus Mess Food-Waste Analytics</a></h4>
-      <p>Live survey and real-time analytics web dashboard deployed on Netlify for tracking hostel mess plate waste.</p>
-      <sub><b>Stack:</b> HTML5 · CSS3 · JavaScript · Google Apps Script · Netlify</sub>
+      <h4>🛡️ Spam Email Detection System</h4>
+      <p>Machine learning classifier web app that detects spam emails with an interactive browser interface.</p>
+      <sub><b>Stack:</b> Python · Scikit-Learn · Pandas · Streamlit</sub>
     </td>
   </tr>
 </table>
 
-> **Other Builds:** **Neon Overdrive** (Three.js WebGL 3D racing game), **Spam Email Detection System** (Scikit-Learn & Streamlit), **Pramaan-Gov** (FastAPI hackathon prototype), **ForestStrike & Project Eclipse** (Unity 6), **Desktop AI Assistant** (Python + Flutter), and a custom **Arduino Uno/Nano Robotic Vehicle** (*Enthusiastic Team Award*, RoboRace).
+> **Other Builds:** **Neon Overdrive** (Three.js WebGL 3D racing game), **Pramaan-Gov** (FastAPI hackathon prototype), **ForestStrike & Project Eclipse** (Unity 6), **Desktop AI Assistant** (Python + Flutter), and a custom **Arduino Uno/Nano Robotic Vehicle** (*Enthusiastic Team Award*, RoboRace).
 
 ---
 
 ### 🏆 Highlights & Leadership
 
 - 🛡️ **Microsoft Innovate 2026 (Team 206 · PS #19):** Built **CIPHER**, an autonomous SOC abuse mailbox triage workstation & M365 Defender SOAR remediation engine.
+- 🐍 **Certificate of Excellence — Digipodium (APR'26 – MAY'26):** Attained **A+ Grade** in *Python With Data Science* (`Reg. No. DP/2026/7617`).
 - 🎤 **16th MACFAIR International, CMS Lucknow (2024):** Delivered a presentation on **Cybersecurity** before delegates from **67 countries**.
 - 🤖 **RoboRace Competition:** Won the **Enthusiastic Team Award** with a custom Arduino Uno/Nano robotic vehicle.
 - 🧑‍💼 **School Head Boy / Council Captain (2023–2024):** Led the student council at Gurukul Academy, Palia Kalan.
-- 🎖️ **NCC 'B' Certificate (2025):** 26 UP BN NCC, HQ Lucknow.
 - 💻 **Computer Fundamentals (Grade 'A'):** VNR Institute.
 
 ---
@@ -104,11 +101,6 @@
 ---
 
 ### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itsofficalsameer&show_icons=true&theme=transparent&hide_border=true&title_color=0ea5e9&icon_color=0ea5e9" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsofficalsameer&layout=compact&theme=transparent&hide_border=true&title_color=0ea5e9" height="165" alt="Top Languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=itsofficalsameer&theme=transparent&hide_border=true&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9" alt="GitHub Streak" />
@@ -134,5 +126,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:1e3a8a,100:0f172a&height=100§ion=footer" alt="Footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0891b2,50:1e3a8a,100:0f172a&height=60§ion=footer" alt="Footer" width="100%" />
 </p>
