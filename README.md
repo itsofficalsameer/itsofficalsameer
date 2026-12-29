@@ -13,8 +13,8 @@
   <a href="https://linkedin.com/in/sameersingh-tech" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-sameersingh--tech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:A26ARIU0095@bennett.edu.in">
-    <img src="https://img.shields.io/badge/Email-itsofficalsameer@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=itsofficalsameer@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-itsofficalsameer%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://instagram.com/code.with.sameerr" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%40code.with.sameerr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
@@ -36,12 +36,12 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,dart,java,js,html,css,flutter,firebase,fastapi,sklearn,threejs,unity,unreal,arduino,git,github,vscode,androidstudio&perline=10" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,c,java,js,html,flutter,firebase,fastapi,sklearn,threejs,unity,unreal,arduino,git,github,vscode,androidstudio&perline=9" alt="Tech Stack Icons" />
 </p>
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
 | **AI / ML & Data** | ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
 | **App, Web & Backend** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Google Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white) |
 | **Game Dev & Hardware** | ![Unity 6](https://img.shields.io/badge/Unity%206-000000?style=flat-square&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) |
@@ -61,7 +61,7 @@
     <td width="50%" valign="top">
       <h4>📧 <a href="https://github.com/itsofficalsameer/outlook-ai-assistant">Mailwise AI</a></h4>
       <p>Flutter + Python Gmail assistant that classifies emails into <b>spam</b>, <b>safe</b>, and <b>normal</b> with color indicators, summarizes threads, and sends pre-meeting notifications.</p>
-      <sub><b>Stack:</b> Flutter · Dart · Python · Firebase Firestore · FCM</sub>
+      <sub><b>Stack:</b> Flutter · Python · Firebase Firestore · FCM</sub>
     </td>
   </tr>
   <tr>
@@ -116,7 +116,7 @@
     <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
    
-  <a href="mailto:itsofficalsameer@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=itsofficalsameer@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
    
