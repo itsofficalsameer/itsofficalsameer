@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-sameersingh--tech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:A26ARIU0095@bennett.edu.in">
-    <img src="https://img.shields.io/badge/Email-A26ARIU0095%40bennett.edu.in-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-itsofficalsameer@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://instagram.com/code.with.sameerr" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%40code.with.sameerr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
@@ -116,7 +116,7 @@
     <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
    
-  <a href="mailto:A26ARIU0095@bennett.edu.in">
+  <a href="mailto:itsofficalsameer@gmail.com">
     <img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
    
