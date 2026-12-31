@@ -96,7 +96,7 @@
 ### 🎓 Education
 
 - **Bennett University, Greater Noida** — B.Tech in Artificial Intelligence, School of AI (`2026–2030`)
-- **Gurukul Academy, Palia Kalan** — Class 12, ISC (PCM + Computer Science, 83%, `2024`)
+- **Gurukul Academy, Palia Kalan** — Class 12, ISC (PCM + Computer Science, 83%, `2025`)
 
 ---
 
